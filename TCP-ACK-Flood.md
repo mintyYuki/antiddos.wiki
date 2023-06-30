@@ -1,4 +1,3 @@
-## What is TCP ACK Flood?
 ## Introduction:
 The TCP ACK flood attack is a form of Denial of Service (DoS) attack that targets the TCP protocol's acknowledgment mechanism. In this attack, the attacker floods the victim's server or network with an overwhelming number of TCP ACK packets, causing resource exhaustion and rendering the system unresponsive to legitimate traffic. In this extensive text, we will explore the details of TCP ACK flood attacks, discuss their implications, and outline effective mitigation strategies.
 
