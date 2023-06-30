@@ -1,4 +1,3 @@
-## What is SYN Flood attack?
 ## Introduction:
 The TCP SYN flood attack is a type of Denial of Service (DoS) attack that targets the TCP handshake process, overwhelming a victim server or network with a flood of SYN packets. SYN flood attacks exploit a vulnerability in the TCP protocol, taking advantage of the three-way handshake mechanism to consume server resources and render the system unresponsive to legitimate traffic. In this extensive text, we will delve into the details of TCP SYN flood attacks, explore their implications, and discuss effective mitigation strategies.
 
