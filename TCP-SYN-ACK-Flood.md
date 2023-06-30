@@ -1,5 +1,5 @@
 ## Introduction:
-The SYN-ACK flood attack is a type of Denial of Service (DoS) attack that targets the TCP handshake process by overwhelming a victim server or network with a flood of SYN-ACK packets. This attack exploits the vulnerabilities in the TCP protocol, causing resource exhaustion and rendering the system unresponsive to legitimate traffic. In this extensive text, we will delve into the details of SYN-ACK flood attacks, explore their implications, and discuss effective mitigation strategies.
+The SYN-ACK flood attack is a type of Denial of Service (DoS) attack that targets the TCP handshake process by overwhelming a victim server or network with a flood of SYN-ACK packets. This attack exploits the vulnerabilities in the TCP protocol, causing resource exhaustion and rendering the system unresponsive to legitimate traffic.
 
 ## Understanding SYN-ACK Flood Attacks:
 In the TCP handshake process, after receiving a SYN packet from a client, the server responds with a SYN-ACK packet to acknowledge the request and initiate the connection establishment. SYN-ACK flood attacks exploit this mechanism by flooding the victim server with a massive volume of SYN-ACK packets without completing the handshake process.
