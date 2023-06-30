@@ -15,7 +15,7 @@ TCP ACK flood attacks can have significant consequences for targeted systems and
 
 - Network Congestion: The high volume of ACK packets generated during an attack can saturate network links and infrastructure components. This congestion can have a cascading effect, impacting other devices and services on the network, leading to widespread disruption.
 
-## How we protect our users against ACK Flood attack?
-- TCP ACK PPS Rate-limit
+## How we protect our users against this attack:
+- Rate-limit
 - Check for belonging to the established connection(s)
-- Protection against spoofing to block spoofed ACK DDoS attacks
+- Protection against spoofing
