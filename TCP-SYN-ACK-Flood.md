@@ -15,8 +15,8 @@ SYN-ACK flood attacks can have severe consequences for targeted systems and netw
 
 - Connection Backlog: As the victim server struggles to establish connections due to the flood of SYN-ACK packets, legitimate connection requests may be delayed or dropped. This backlog of pending connections further exacerbates the impact on the server's performance and user experience.
 
-## How we protect our users against SYN-ACK Flood attack:
-- TCP SYN-ACK PPS Rate-limit
+## How we protect our users against this attack:
+- Rate-limit
 - Automatic TCP SYN Cookies
-- Protection against spoofing to block spoofed SYN-ACK DDoS attacks
+- Protection against spoofing
 - Check for belonging to the established connection(s)
