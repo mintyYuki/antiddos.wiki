@@ -16,5 +16,5 @@ Spoofing and Fraggle attacks can have severe consequences for targeted systems a
 
 - Network Congestion: Fraggle attacks, in particular, create network congestion by amplifying and redirecting traffic to the target. The victim's network becomes saturated with amplified responses, leading to latency, packet loss, and degradation of overall network performance.
 
-## How we protect our users against these attacks:
-We enable the reverse-path filter and disallow broadcasted traffic, ensuring that your server cannot be used as a TCP/ICMP reflector any longer. But, thats not all :)
+## How does the script deals with that:
+We just enable the reverse-path filter and disallow broadcasted traffic while blocking invalid packets + DNS/NTP Reflection payloads, ensuring that your server cannot be used as a TCP/ICMP/UDP reflector any longer. But, thats not all :)
