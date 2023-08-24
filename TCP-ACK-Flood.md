@@ -15,7 +15,7 @@ TCP ACK flood attacks can have significant consequences for targeted systems and
 
 - Network Congestion: The high volume of ACK packets generated during an attack can saturate network links and infrastructure components. This congestion can have a cascading effect, impacting other devices and services on the network, leading to widespread disruption.
 
-## How we protect our users against this attack:
+## How the script deals with that:
 - Rate-Limit for that + outgoing RST
 - Stateful Packet Inspection
 - Anti-Spoofing
