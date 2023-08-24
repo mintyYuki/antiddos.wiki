@@ -19,6 +19,6 @@ HANDSHAKE and Slowloris attacks can have significant consequences for targeted s
 - Service Disruption: HANDSHAKE and Slowloris attacks disrupt the normal operation of targeted services, preventing legitimate users from accessing the services. This can lead to interruptions in critical business operations, loss of productivity, or impaired customer experience.
 
 ## How we protect our users against these attacks:
-- Various rate-limits
-- Opened connection limiting (per-ip)
-- Other methods
+- Rate-Limits.
+- Opened connection limiting. (per-ip)
+- Other methods.
