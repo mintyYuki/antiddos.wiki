@@ -1,23 +1,23 @@
+
 ## Introduction:
-The TCP FIN-RST flood attack is a sophisticated form of Denial of Service (DoS) attack that targets the TCP protocol by overwhelming a victim server or network with an overwhelming number of FIN (Finish) and RST (Reset) packets simultaneously. This attack exploits vulnerabilities in the TCP protocol's connection termination process, causing resource exhaustion and rendering the system unresponsive to legitimate traffic.
+The TCP RST flood attack is a sophisticated type of Denial of Service (DoS) attack that exploits vulnerabilities in the TCP protocol's connection reset mechanism. This attack aims to overwhelm a target server or network by inundating it with an excessive number of RST (Reset) packets. The consequences of a successful TCP RST flood attack can include severe resource exhaustion and the impairment of legitimate network activities.
 
-## Understanding TCP FIN-RST Flood Attacks:
-In the TCP protocol, the FIN packet is used to initiate the graceful termination of a TCP connection, while the RST packet is used to reset an established connection. TCP FIN-RST flood attacks involve flooding the victim server with a massive volume of spoofed or randomly generated FIN and RST packets simultaneously, overwhelming the server's resources and hindering its ability to handle legitimate requests.
+## Understanding TCP RST Flood Attacks:
+In the TCP protocol, the RST packet serves the purpose of forcibly terminating an established connection. A TCP RST flood attack involves flooding the victim server with an enormous volume of RST packets, often employing techniques like IP address spoofing or the generation of random source IP addresses. By doing so, the attacker forces the targeted server to allocate resources for processing these packets.
 
-During a TCP FIN-RST flood attack, the attacker sends an overwhelming flood of FIN and RST packets to the victim server, typically with forged or randomly generated source IP addresses. The victim server allocates resources to process these packets, including memory, CPU cycles, and network bandwidth. The excessive volume of packets consumes these resources, leading to performance degradation, service disruptions, or complete unavailability.
+During a TCP RST flood attack, the attacker overwhelms the victim's resources, including memory, CPU cycles, and network bandwidth. This flood of RST packets consumes these resources rapidly, causing a variety of issues such as degradation in performance, disruptions in services, and, in the worst case, rendering the system completely unresponsive.
 
-## Implications of TCP FIN-RST Flood Attacks:
-TCP FIN-RST flood attacks can have significant consequences for targeted systems and networks, including:
+## Implications of TCP RST Flood Attacks:
+The consequences of TCP RST flood attacks can be dire for the targeted systems and networks:
 
-- Denial of Service (DoS): The flood of FIN and RST packets overwhelms the victim server, depleting its resources and causing a denial of service for legitimate users. This disrupts critical services, leading to financial losses, customer dissatisfaction, and reputational damage.
+- Denial of Service (DoS): The barrage of RST packets inundates the victim server, depleting its resources and resulting in denial of service for legitimate users. Critical services become unavailable, leading to financial losses, negative user experiences, and harm to the victim's reputation.
 
-- Resource Exhaustion: TCP FIN-RST flood attacks consume substantial server resources, including memory, CPU cycles, and network bandwidth. The high load imposed by the flood of packets can lead to system instability, crashes, or unresponsiveness.
+- Resource Depletion: TCP RST flood attacks lead to substantial exhaustion of server resources like memory, CPU cycles, and network bandwidth. The excessive load imposed by the attack can destabilize the system, causing crashes, slowdowns, or even system unavailability.
 
-- Connection Instability: The flood of FIN and RST packets interferes with the proper termination of TCP connections. Legitimate connections may be disrupted, leading to connection instability, data loss, and the need for re-establishment of connections.
+- Connection Disruption: The high volume of RST packets interferes with the proper functioning of TCP connections. Legitimate connections might be forcibly terminated, causing connection instability, potential data loss, and necessitating the re-establishment of connections.
 
-## How we protect our users against this attack:
+## How we protect users against this attack:
 - Rate-limit
-- Check for belonging to the established connection(s) (SPI Feature)
+- Stateful Packet Inspection
 - Protection against spoofing
-- Invalid packets blocking
 - Other methods
