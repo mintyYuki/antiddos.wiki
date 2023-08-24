@@ -1,3 +1,3 @@
-### Welcome to the yuki antiddos
-- yuki antiddos is a bash firewall script that protects against many remote attacks using special iptables-nft rules and sysctl.conf tweaks.
-- Check other pages, we have information about common attacks and how my script deals with them :)
+## Welcome to the yuki antiDDoS!
+- 🛡️ Yuki Anti-DDoS is a powerful bash firewall script designed to shield your network against a wide array of remote attacks. It accomplishes this through the implementation of specially crafted iptables-nft rules and fine-tuned sysctl.conf adjustments.
+- Check other pages, we have information about common attacks and how the script deals with them all :)
