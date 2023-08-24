@@ -20,7 +20,7 @@ ICMP flood and PoD attacks can have significant consequences for targeted system
 
 - System Vulnerabilities: ICMP flood attacks and PoD attacks highlight vulnerabilities in network protocols and systems. These attacks expose flaws in the implementation of ICMP or IP protocols, requiring system administrators to address these vulnerabilities through software patches, configuration updates, or security enhancements.
 
-## How we protect our users against this attack:
+## How does the script deals with that:
 - Rate-limit (all ICMP)
 - Length-limit (ICMP type 8)
 
