@@ -17,6 +17,7 @@ TCP FIN-RST flood attacks can have significant consequences for targeted systems
 
 ## How we protect our users against this attack:
 - Rate-limit
-- Check for belonging to the established connection(s)
+- Check for belonging to the established connection(s) (SPI Feature)
 - Protection against spoofing
+- Invalid packets blocking
 - Other methods
