@@ -16,8 +16,8 @@ The consequences of TCP RST flood attacks can be dire for the targeted systems a
 
 - Connection Disruption: The high volume of RST packets interferes with the proper functioning of TCP connections. Legitimate connections might be forcibly terminated, causing connection instability, potential data loss, and necessitating the re-establishment of connections.
 
-## How we protect users against this attack:
-- Rate-limit
+## How the script deals with that:
+- Rate-Limit
 - Stateful Packet Inspection
-- Protection against spoofing
+- Anti-Spoofing
 - Other methods
