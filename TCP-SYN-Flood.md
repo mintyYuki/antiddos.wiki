@@ -15,7 +15,8 @@ TCP SYN flood attacks can have severe consequences for targeted systems and netw
 
 - Collateral Damage: In some cases, SYN flood attacks can also impact network infrastructure, routers, and firewalls, leading to widespread network outages or affecting other interconnected systems.
 
-## How we protect our users against this attack:
-- Rate-limit
-- Automatic TCP SYN Cookies
-- Protection against spoofing
+## How the script deals with that:
+- Rate-Limit.
+- Automatic TCP SYN Cookies.
+- Anti-Spoofing.
+- Other methods.
