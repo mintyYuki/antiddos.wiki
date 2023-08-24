@@ -17,9 +17,10 @@ TCP sophisticated attacks can have significant consequences for targeted systems
 
 - Security Risks: TCP sophisticated attacks may also pose security risks by exploiting vulnerabilities in TCP implementations. These attacks can bypass security mechanisms, such as firewalls or intrusion detection systems, leading to potential unauthorized access, data breaches, or other malicious activities.
 
-## How we protect our users against these attacks:
-- Invalid Traffic Blocking
-- TCP MSS Filter
-- TCP Flag Filter
-- Protection against spoofing
-- Other methods
+## How the script deals with that:
+- Stateful Packet Inspection.
+- TCP MSS Filter.
+- TCP Flag Filter.
+- Anti-Spoofing.
+- Rate-Limits.
+- Other methods.
