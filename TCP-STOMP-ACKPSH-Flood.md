@@ -16,7 +16,7 @@ TCP STOMP/ACK PSH attacks can have severe consequences for targeted systems and 
 - Application Disruption: The excessive volume of PSH packets in TCP STOMP/ACK PSH attacks can disrupt the delivery of data to the receiving application. This can lead to application malfunctions, data corruption, or inability to process legitimate requests.
 
 ## How the script deals with that:
-- Rate-Limit.
+- Rate-Limit. [Optional]
 - Stateful Packet Inspection.
 - Anti-Spoofing.
 - Other methods.
