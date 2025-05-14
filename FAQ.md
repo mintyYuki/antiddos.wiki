@@ -1,7 +1,7 @@
 ---
 
 - **Q: Does the script work with asymmetric routing?**  
-  **A:** Nope. RP filter will nuke the packets. To fix it, open `default-rules.nft` and comment out the RP Filter rule — see the screenshot.  
+  **A:** Nope. RP filter will nuke the packets. To fix it, open `10-main.nft` and comment out the RP Filter rule — see the screenshot.  
   <details>
     <summary>Commented out RP Filter rule</summary>
     <br>
@@ -11,7 +11,7 @@
 ---
 
 - **Q: Does this script work on routers?**  
-  **A:** By default — no, it's for servers and desktops. But you *can* get it working by reviewing rules in `default-rules.nft` and tweaks in `sysctl.conf` (we have comments there that'll let you know what should you comment out). Also, check out <a href="https://www.google.com/search?q=nftables+fastpath">Fast-path</a> — worth it.
+  **A:** By default — no, it's for servers and desktops. But you *can* get it working by reviewing rules in `10-main.nft` and tweaks in `sysctl.conf` (we have comments there that'll let you know what should you comment out). Also, check out <a href="https://www.google.com/search?q=nftables+fastpath">Fast-path</a> — worth it.
 
 ---
 
@@ -43,8 +43,9 @@
   3. Flush the rules (optional):  
      `sudo nft flush ruleset`  
   4. If using a restored config, apply it immediately:  
-     `sudo nft -f -o /etc/nftables.conf`  
-  5. Delete the script folder. Done.  
+     `sudo nft -f -o /etc/nftables.conf`
+  5. `sudo rm -r /etc/yukiscript`
+  6. Delete the script folder. Done.  
   **Note:** `-f` = apply from file, `-o` = optimize (e.g., merge rules).
 
 ---
